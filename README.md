@@ -2,7 +2,7 @@
 <h3 align="center">A passionate developer from India</h3>
 
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img align="right" alt="coding" width="400" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgifdb.com%2Fimages%2Fthumbnail%2Fanimated-chock-coding-c78f6elj32sfoi8q.gif&f=1&nofb=1&ipt=5ccfa017e28d704ecf6384489d8b16ee53b782abab01b766f8b6321019c7e00c&ipo=images">
 
 - 🔭 I’m currently working on **RESQ**
 
