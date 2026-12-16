@@ -1,4 +1,4 @@
-![logo](https://github.com/AarynnX/AarynnX/blob/main/Gemini_Generated_Image_c871df08d0c56689.png)
+![logo](https://github.com/AarynnX/AarynnX/blob/main/Gemini_Generated_Image_26dcc2fb486442e2.png)
 
 <h1 align="center">Hi 👋, I'm Aryan Dubey</h1>
 <h3 align="center">A passionate developer from India</h3>
